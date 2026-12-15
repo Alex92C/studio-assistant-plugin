@@ -15,7 +15,7 @@ https://mcp.classesbook.com
 - Sign in with the same email, password or Google account you use in ClassesBook. The account must already exist.
 - The server acts only as the signed-in user. Role (owner, instructor, member) and studio are derived on the server, never from the client. There is no shared API key: never paste a key or token into chat.
 
-You don't need this plugin to use the connector: any MCP client that supports remote servers with OAuth can add the URL above. See the setup guide for Claude, ChatGPT, Grok Bot, Cursor, Mistral Le Chat, Gemini CLI, Codex, VS Code, n8n and more: https://classesbook.com/ai-connector/ *(page pending publication)*.
+You don't need this plugin to use the connector: any MCP client that supports remote servers with OAuth can add the URL above. See the setup guide for Claude, ChatGPT, Grok Bot, Cursor, Mistral Le Chat, Gemini CLI, Codex, VS Code, n8n and more: https://classesbook.com/ai-connector/.
 
 ## Install in Grok Bot
 
@@ -59,19 +59,21 @@ You should get your role, the studio timezone, the booking window and upcoming c
 ## Layout
 
 ```
-plugin.json                 Agent Plugins manifest
+plugin.json                 Agent Plugins 1.0.0 manifest (portable core)
 .cursor-plugin/plugin.json  Cursor plugin manifest
 .claude-plugin/plugin.json  Claude plugin manifest
-mcp.json / .mcp.json        Remote MCP URL
+mcp.json                    Remote MCP URL (Agent Plugins format)
+.mcp.json                   Remote MCP URL (Claude Code format)
 gemini-extension.json       Gemini CLI extension manifest (+ GEMINI.md context)
 skills/                     Workflow skills
-assets/logo.png             Marketplace logo (512×512)
+assets/logo.png             Marketplace logo (512×512, transparent)
+assets/logo-white-bg.png    Same logo on a white square plate (512×512)
 ```
 
 ## Privacy, terms and support
 
-- Privacy: https://classesbook.com/ai-connector/privacy/ *(pending publication)*; general policy https://classesbook.com/privacy-policy/
-- Terms: https://classesbook.com/ai-connector/terms/ *(pending publication)*; general terms https://classesbook.com/terms-of-service/
+- Privacy: https://classesbook.com/ai-connector/privacy-notice/; general policy https://classesbook.com/privacy-policy/
+- Terms: https://classesbook.com/ai-connector/terms-of-use/; general terms https://classesbook.com/terms-of-service/
 - Support: support@classesbook.com
 
 ## License
